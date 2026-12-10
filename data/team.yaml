@@ -357,6 +357,15 @@
     - Bäcker-Konditorin
   site: bifang-säli
 
+- firstname: Jacqueline
+  lastname: Zürcher
+  picture: Jacqueline_Zürcher.jpg
+  function:
+    - Betreuungsassistenz
+#  education:
+#    - Bäcker-Konditorin
+  site: bifang-säli
+
 - firstname: Naomi
   lastname: Köbeli
   picture: Naomi_Köbeli.jpg
