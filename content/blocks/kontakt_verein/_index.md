@@ -15,6 +15,6 @@ Solothurnertrasse 236<br>
 **Präsident**<br>
 Franco Giori<br>
 Paul-Brandt-Strasse 5<br>
-4600 Olten
+4600 Olten<br>
 Tel. +41 79 330 70 70<br>
 [praesident@kinderkrippe-olten.ch](mailto:praesident@kinderkrippe-olten.ch)
