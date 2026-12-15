@@ -121,7 +121,7 @@ jobs:
           unzip -q "${dir}.zip"
           sudo install -m 0755 "${dir}/rclone" /usr/local/bin/rclone
           rm -rf "${dir}" "${dir}.zip"
-          rclone version | head -1
+          rclone version | sed -n 1p
 
       - name: Fetch job ads from OpenCloud
         env:

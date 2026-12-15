@@ -91,7 +91,7 @@ jobs:
           unzip -q "${dir}.zip"
           sudo install -m 0755 "${dir}/rclone" /usr/local/bin/rclone
           rm -rf "${dir}" "${dir}.zip"
-          rclone version | head -1
+          rclone version | sed -n 1p
 
       - name: Install pandoc, poppler and the imaging libraries
         run: |
@@ -106,8 +106,8 @@ jobs:
           # silent corpus-wide rewrite. Pillow and numpy are for de-duplication only.
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends poppler-utils python3-pil python3-numpy
-          pandoc --version | head -1
-          pdftohtml -v 2>&1 | head -1
+          pandoc --version | sed -n 1p
+          pdftohtml -v 2>&1 | sed -n 1p
           # medien_convert.py imports these lazily, inside the de-duplication pass,
           # and ImportError is NOT in the CLI's caught-exception tuple -- so a wrong
           # interpreter surfaces mid-run as a traceback under a misleading heading.

@@ -118,8 +118,8 @@ jobs:
           sudo dpkg -i "$deb"
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends poppler-utils python3-pil python3-numpy
-          pandoc --version | head -1
-          pdftohtml -v 2>&1 | head -1
+          pandoc --version | sed -n 1p
+          pdftohtml -v 2>&1 | sed -n 1p
           # medien_convert.py imports these lazily and the CLI does not catch
           # ImportError, so a wrong interpreter would surface as a traceback inside a
           # test rather than as "the imaging libraries are not installed".
